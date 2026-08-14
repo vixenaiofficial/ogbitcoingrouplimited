@@ -9,16 +9,16 @@
     <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
     <meta property="og:title" content="Justin Kingsley Efosa - Bitcoin Trader & Solar Engineer | OgBitcoin Group">
     <meta property="og:description" content="Innovative Bitcoin trader and solar engineer based in Benin City, Edo State. OgBitcoin Group Limited - Leading cryptocurrency and renewable energy solutions.">
-    <meta property="og:image" content="_logo.jpg">
+    <meta property="og:image" content="images/logo.jpg">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://ogbitcoingroup.com">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Justin Kingsley Efosa - Bitcoin Trader & Solar Engineer">
     <meta name="twitter:description" content="Cryptocurrency trading and renewable energy solutions in Benin City, Nigeria">
-    <meta name="twitter:image" content="_logo.jpg">
+    <meta name="twitter:image" content="images/logo.jpg">
     <title>Justin Kingsley Efosa | Bitcoin Trader & Solar Engineer | OgBitcoin Group Limited</title>
     <link rel="canonical" href="https://ogbitcoingroup.com">
-    <link rel="icon" type="image/jpeg" href="_logo.jpg">
+    <link rel="icon" type="image/jpeg" href="images/logo.jpg">
     
     <!-- Schema.org Structured Data -->
     <script type="application/ld+json">
@@ -26,7 +26,7 @@
       "@context": "https://schema.org",
       "@type": "Person",
       "name": "Justin Kingsley Efosa",
-      "image": "_logo.jpg",
+      "image": "images/logo.jpg",
       "description": "Bitcoin Trader and Solar Engineer",
       "jobTitle": "Founder & CEO",
       "telephone": "+234-706-249-4176",
@@ -69,7 +69,7 @@
       "@type": "LocalBusiness",
       "name": "OgBitcoin Group Limited",
       "description": "Bitcoin Trading & Solar Energy Solutions Provider",
-      "image": "_logo.jpg",
+      "image": "images/logo.jpg",
       "founder": "Justin Kingsley Efosa",
       "foundingDate": "2021",
       "address": {
@@ -128,6 +128,55 @@
           }
         ]
       }
+    }
+    </script>
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Who is Justin Kingsley Efosa?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Justin Kingsley Efosa is the Founder & CEO of OgBitcoin Group Limited, based in Benin City, Edo State, Nigeria. With over 5 years of experience, he specializes in Bitcoin trading, cryptocurrency investment advisory, and solar energy engineering."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does OgBitcoin Group Limited do?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "OgBitcoin Group Limited offers comprehensive services in Bitcoin trading, cryptocurrency investment advisory, solar energy system design & installation, and renewable energy transition consulting."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How experienced is Justin in Bitcoin trading?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Justin has over 5 years of professional experience in Bitcoin and cryptocurrency trading, helping clients build diversified portfolios and manage risk effectively."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where is Justin Kingsley Efosa located?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Justin is based in Benin City, Edo State, Nigeria. OgBitcoin Group Limited serves clients across West Africa and beyond, offering remote services."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How can I contact OgBitcoin Group Limited?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Phone: +234 706 249 4176, Email: ogbitcoingrouplimited@gmail.com, Location: Benin City, Edo State, Nigeria. Available 24/7 for inquiries."
+          }
+        }
+      ]
     }
     </script>
 
@@ -595,6 +644,98 @@
             line-height: 1.8;
         }
 
+        /* FAQ Section */
+        .faq {
+            padding: 5rem 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .faq-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .faq-item {
+            background: white;
+            border-radius: 0.75rem;
+            border: 1px solid var(--border);
+            overflow: hidden;
+            transition: all 0.3s ease;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+        }
+
+        .faq-item:hover {
+            box-shadow: 0 8px 20px rgba(245, 158, 11, 0.15);
+            border-color: var(--primary);
+        }
+
+        .faq-question {
+            padding: 1.5rem;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: linear-gradient(135deg, rgba(245, 158, 11, 0.05) 0%, rgba(255, 149, 0, 0.05) 100%);
+            transition: all 0.3s ease;
+        }
+
+        .faq-item:hover .faq-question {
+            background: linear-gradient(135deg, rgba(245, 158, 11, 0.1) 0%, rgba(255, 149, 0, 0.1) 100%);
+        }
+
+        .faq-question h3 {
+            font-size: 1.1rem;
+            color: var(--darker);
+            margin: 0;
+            font-weight: 700;
+            text-align: left;
+        }
+
+        .faq-icon {
+            font-size: 1.5rem;
+            color: var(--primary);
+            font-weight: bold;
+            min-width: 30px;
+            text-align: right;
+            transition: transform 0.3s ease;
+        }
+
+        .faq-item.active .faq-icon {
+            transform: rotate(45deg);
+        }
+
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease;
+            background: white;
+        }
+
+        .faq-item.active .faq-answer {
+            max-height: 500px;
+        }
+
+        .faq-answer p {
+            padding: 0 1.5rem 1.5rem 1.5rem;
+            margin: 0;
+            color: var(--text-secondary);
+            line-height: 1.8;
+            font-size: 0.95rem;
+        }
+
+        .faq-answer strong {
+            color: var(--primary);
+            font-weight: 600;
+        }
+
+        .faq-answer br {
+            display: block;
+            content: '';
+            margin: 0.5rem 0;
+        }
+
         /* Gallery Section */
         .gallery {
             padding: 5rem 2rem;
@@ -966,7 +1107,7 @@
     <nav>
         <div class="container">
             <div class="logo-section">
-                <img src="_logo.jpg" alt="OgBitcoin Group Limited Logo" class="logo-img">
+                <img src="images/logo.jpg" alt="OgBitcoin Group Limited Logo" class="logo-img">
                 <span class="logo-text">OgBitcoin</span>
             </div>
             <ul>
@@ -974,6 +1115,7 @@
                 <li><a href="#about">About</a></li>
                 <li><a href="#services">Services</a></li>
                 <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#faq">FAQ</a></li>
                 <li><a href="#contact">Contact</a></li>
                 <li><a href="https://www.linkedin.com/in/justin-kingsley-a2822542a/" target="_blank" class="cta-button">LinkedIn</a></li>
             </ul>
@@ -1011,7 +1153,7 @@
                 </div>
             </div>
             <div class="hero-image">
-                <img src="img1.jpg" alt="Justin Kingsley Efosa - Bitcoin Trader & Solar Engineer">
+                <img src="images/img1.jpg" alt="Justin Kingsley Efosa - Bitcoin Trader & Solar Engineer">
             </div>
         </div>
     </section>
@@ -1052,7 +1194,7 @@
                 </div>
             </div>
             <div class="about-image">
-                <img src="img2.jpg" alt="Justin in traditional attire">
+                <img src="images/img2.jpg" alt="Justin in traditional attire">
             </div>
         </div>
     </section>
@@ -1113,13 +1255,13 @@
         <h2 class="section-title">Photo <span class="gradient">Gallery</span></h2>
         <div class="gallery-grid">
             <div class="gallery-item">
-                <img src="img1.jpg" alt="Professional portfolio image 1">
+                <img src="images/img1.jpg" alt="Professional portfolio image 1">
             </div>
             <div class="gallery-item">
-                <img src="img2.jpg" alt="Professional portfolio image 2">
+                <img src="images/img2.jpg" alt="Professional portfolio image 2">
             </div>
             <div class="gallery-item">
-                <img src="img3.jpg" alt="Professional portfolio image 3">
+                <img src="images/img3.jpg" alt="Professional portfolio image 3">
             </div>
         </div>
     </section>
@@ -1152,6 +1294,156 @@
                         and renewable energy solutions is innovative."
                     </p>
                     <div class="testimonial-author">— Tunde A., Benin City</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq" id="faq">
+        <div class="container">
+            <h2 class="section-title">Frequently Asked <span class="gradient">Questions</span></h2>
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Who is Justin Kingsley Efosa?</h3>
+                        <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Justin Kingsley Efosa is the Founder & CEO of OgBitcoin Group Limited, based in Benin City, Edo State, Nigeria. 
+                        With over 5 years of experience, he specializes in Bitcoin trading, cryptocurrency investment advisory, and solar energy engineering. 
+                        He has successfully served over 500+ clients across West Africa, combining innovative financial technology with sustainable energy solutions.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>What does OgBitcoin Group Limited do?</h3>
+                        <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>OgBitcoin Group Limited offers comprehensive services in Bitcoin trading, cryptocurrency investment advisory, solar energy system design & installation, 
+                        and renewable energy transition consulting. We help individuals and businesses maximize crypto investments while transitioning to sustainable energy solutions.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Is Justin Kingsley Efosa married?</h3>
+                        <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Justin maintains a professional focus on his business ventures and personal life privacy. 
+                        His dedication to OgBitcoin Group Limited and serving 500+ satisfied clients remains his primary priority. 
+                        For business inquiries, feel free to contact him directly.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>How experienced is Justin in Bitcoin trading?</h3>
+                        <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Justin has over 5 years of professional experience in Bitcoin and cryptocurrency trading. He's helped clients build diversified crypto portfolios, 
+                        manage risk effectively, and maximize returns. His strategic approach combines technical analysis with market fundamentals for consistent results.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Can I trust Justin with my Bitcoin investment?</h3>
+                        <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes, trust is foundational to OgBitcoin Group Limited. With 500+ satisfied clients and 5+ years in the industry, 
+                        Justin has built a reputation for transparency, integrity, and calculated risk management. 
+                        All clients receive detailed portfolio reports and strategic guidance backed by market expertise.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Where is Justin Kingsley Efosa located?</h3>
+                        <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Justin is based in Benin City, Edo State, Nigeria. OgBitcoin Group Limited serves clients across West Africa and beyond, 
+                        offering remote cryptocurrency trading services and consultation for solar energy projects. 
+                        Contact available via phone (+234 706 249 4176) or email for local or international inquiries.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>How much does Bitcoin trading service cost?</h3>
+                        <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Pricing for Bitcoin trading services is customized based on portfolio size, investment goals, and risk profile. 
+                        Contact OgBitcoin Group Limited directly at +234 706 249 4176 or ogbitcoingrouplimited@gmail.com for a personalized consultation and fee structure.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>What solar services does OgBitcoin offer?</h3>
+                        <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>OgBitcoin offers complete solar energy solutions including system design, installation, maintenance, and energy transition consulting. 
+                        Services cover residential solar installations, commercial solar projects, and strategic planning for transitioning to renewable energy. 
+                        All installations are backed by professional support and warranty.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>How can I start trading Bitcoin with OgBitcoin?</h3>
+                        <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Starting is simple: Contact OgBitcoin Group Limited via phone (+234 706 249 4176), email (ogbitcoingrouplimited@gmail.com), or WhatsApp. 
+                        Schedule a consultation to discuss your investment goals, risk tolerance, and portfolio size. 
+                        Justin will create a customized trading strategy tailored to your needs.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Does Justin offer cryptocurrency education?</h3>
+                        <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes, OgBitcoin Group Limited provides consultation and guidance on cryptocurrency fundamentals, trading strategies, and market analysis. 
+                        While formal educational programs may vary, personalized mentoring is available for clients. Contact for details on educational services.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>What makes Justin different from other traders?</h3>
+                        <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Justin stands out through: Transparent communication, calculated risk management, 500+ satisfied clients, 5+ years professional experience, 
+                        and a unique integrated approach combining cryptocurrency trading with sustainable solar energy solutions. 
+                        His commitment to long-term client success over quick gains sets him apart.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>How do I contact OgBitcoin Group Limited?</h3>
+                        <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p><strong>Phone (Call/WhatsApp):</strong> +234 706 249 4176<br>
+                        <strong>Email:</strong> ogbitcoingrouplimited@gmail.com<br>
+                        <strong>Location:</strong> Benin City, Edo State, Nigeria<br>
+                        <strong>Social Media:</strong> Instagram (@ogbitcoin_official) | TikTok (@ogbitcoin_official_) | LinkedIn (Justin Kingsley Efosa)<br>
+                        Available 24/7 for inquiries and consultations.</p>
+                    </div>
                 </div>
             </div>
         </div>
@@ -1235,6 +1527,7 @@
             <a href="#about">About</a>
             <a href="#services">Services</a>
             <a href="#gallery">Gallery</a>
+            <a href="#faq">FAQ</a>
             <a href="#contact">Contact</a>
         </div>
         <div class="social-links">
@@ -1251,6 +1544,20 @@
     </footer>
 
     <script>
+        // FAQ Toggle Functionality
+        document.querySelectorAll('.faq-item').forEach(item => {
+            item.querySelector('.faq-question').addEventListener('click', () => {
+                // Close other items
+                document.querySelectorAll('.faq-item').forEach(otherItem => {
+                    if (otherItem !== item && otherItem.classList.contains('active')) {
+                        otherItem.classList.remove('active');
+                    }
+                });
+                // Toggle current item
+                item.classList.toggle('active');
+            });
+        });
+
         // Navigation scroll effect
         window.addEventListener('scroll', () => {
             const nav = document.querySelector('nav');
@@ -1321,7 +1628,7 @@
             });
         }, observerOptions);
 
-        document.querySelectorAll('.service-card, .stat, .about-item, .gallery-item, .testimonial-card, .contact-item').forEach(el => {
+        document.querySelectorAll('.service-card, .stat, .about-item, .gallery-item, .testimonial-card, .contact-item, .faq-item').forEach(el => {
             observer.observe(el);
         });
     </script>
