@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ogbitcoingroup.com/sitemap.xml
+Sitemap: https://ogbitcoingrouplimited.com/sitemap.xml
